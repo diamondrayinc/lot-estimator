@@ -1,0 +1,14 @@
+{
+  "name": "lot-estimator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static landscape/hardscape material estimator with OpenStreetMap drawing (Diamond Ray Inc). Build output in dist/.",
+  "scripts": {
+    "build": "cd src && python3 pdfgen.py",
+    "dev": "wrangler pages dev dist --port 8811",
+    "test": "python3 tests/check.py && python3 tests/calc_check.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
